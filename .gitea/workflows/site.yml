@@ -1,0 +1,24 @@
+name: Validate site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    container: node:26.15.0-bookworm@sha256:b355f0cc26c413eda7a4e04be3d14a992b5aa37ee2a5d772f626f01f77c47255
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check scripts
+        run: |
+          bash -n scripts/build-site.sh
+          node --check js/portfolio.js
+          node --check scripts/check-site.mjs
+      - name: Build site
+        run: bash scripts/build-site.sh
+      - name: Check published files and links
+        run: node scripts/check-site.mjs _site

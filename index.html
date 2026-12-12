@@ -1,392 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-	<title>Luke Tainton</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-	<link rel="stylesheet" href="css/animate.css">
-
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-
-	<link rel="stylesheet" href="css/aos.css">
-
-	<link rel="stylesheet" href="css/ionicons.min.css">
-
-	<link rel="stylesheet" href="css/flaticon.css">
-	<link rel="stylesheet" href="css/icomoon.css">
-	<link rel="stylesheet" href="css/style.css">
-
-	<script> if (location.protocol !== "https:") location.protocol = "https:";</script>
-
-	<link rel="openid.server" href="https://indieauth.com/openid" />
-	<link rel="openid.delegate" href="https://luke.tainton.uk/" />
-
-	<!-- Matomo -->
-	<script type="text/javascript">
-		var _paq = window._paq = window._paq || [];
-		/* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-		_paq.push(['trackPageView']);
-		_paq.push(['enableLinkTracking']);
-		(function () {
-			var u = "https://matomo.tainton.uk/";
-			_paq.push(['setTrackerUrl', u + 'matomo.php']);
-			_paq.push(['setSiteId', '2']);
-			var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
-			g.type = 'text/javascript'; g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
-		})();
-	</script>
-	<noscript>
-		<p><img src="https://matomo.tainton.uk/matomo.php?idsite=2&amp;rec=1" style="border:0;" alt="" /></p>
-	</noscript>
-	<!-- End Matomo Code -->
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="Luke Tainton is a Network Automation Engineer and Site Reliability Engineer working in IT network engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luke Tainton — Network Automation Engineer">
+  <meta property="og:description" content="Network automation, engineering and reliability.">
+  <meta property="og:url" content="https://luke.tainton.uk/">
+  <title>Luke Tainton — Network Automation Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23172633'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='29' font-weight='bold' text-anchor='middle' fill='white'%3ELT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script src="js/portfolio.js" defer></script>
+  <link rel="openid.server" href="https://indieauth.com/openid">
+  <link rel="openid.delegate" href="https://luke.tainton.uk/">
+  <script>var _paq=window._paq=window._paq||[];_paq.push(['trackPageView']);_paq.push(['enableLinkTracking']);(function(){var u='https://matomo.tainton.uk/';_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setSiteId','2']);var d=document,s=d.createElement('script'),f=d.getElementsByTagName('script')[0];s.async=true;s.src=u+'matomo.js';f.parentNode.insertBefore(s,f)})()</script>
 </head>
-
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-		<div class="container">
-			<a class="navbar-brand" href="index.html"><span>L</span>uke Tainton</a>
-			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
-				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
-			</button>
-
-			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
-					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-					<li class="nav-item"><a href="https://github.com/luketainton" target="_blank"
-							class="nav-link"><span>GitHub</span></a></li>
-					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-
-	<section class="hero-wrap js-fullheight">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row no-gutters slider-text js-fullheight justify-content-center align-items-center">
-				<div class="col-lg-8 col-md-6 ftco-animate d-flex align-items-center">
-					<div class="text text-center">
-						<span class="subheading">Hey! I'm</span>
-						<h1>Luke Tainton</h1>
-						<h2>I'm a
-							<span class="txt-rotate" data-period="2000"
-								data-rotate='[ "Network Engineer", "Automation Enthusiast", "Programming Hobbyist" ]'></span>
-						</h2>
-					</div>
-				</div>
-			</div>
-		</div>
-		</div>
-	</section>
-
-	<section class="ftco-about img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row d-flex no-gutters">
-				<div class="col-md-6 col-lg-6 d-flex">
-					<div class="img-about img d-flex align-items-stretch">
-						<div class="overlay"></div>
-						<div class="img d-flex align-self-stretch align-items-center"
-							style="background-image:url(images/about/me.jpg);">
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-6 pl-md-5 py-5">
-					<div class="row justify-content-start pb-3">
-						<div class="col-md-12 heading-section ftco-animate">
-							<h1 class="big">About</h1>
-							<h2 class="mb-4">About Me</h2>
-							<p>Here's where you can find me.</p>
-							<ul class="about-info mt-4 px-md-0 px-2">
-								<li class="d-flex"><span>Email:</span> <span><a rel="me"
-											href="mailto:luke@tainton.uk">luke@tainton.uk</a></span></li>
-								<li class="d-flex"><span>GitHub:</span> <span><a rel="me"
-											href="https://github.com/luketainton" target="_blank">luketainton</a></span>
-								</li>
-								<li class="d-flex"><span>LinkedIn:</span> <span><a rel="me"
-											href="https://linkedin.com/in/luketainton"
-											target="_blank">luketainton</a></span></li>
-							</ul>
-							<p><a href="#contact-section">Drop me an email</a> if you'd like a copy of my CV.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section ftco-no-pb goto-here" id="resume-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-3">
-					<nav id="navi">
-						<ul>
-							<li><a href="#page-1">Education</a></li>
-							<li><a href="#page-2">Experience</a></li>
-							<li><a href="#page-4">Awards &amp; Certifications</a></li>
-						</ul>
-					</nav>
-				</div>
-				<div class="col-md-9">
-					<div id="page-1" class="page one">
-						<h2 class="heading">Education</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">September 2016 - July 2020</span>
-								<h2>Bachelor of Science with Honours, Computer Networks</h2>
-								<span class="position">Birmingham City University</span>
-								<p>Achieved a First Class Honours, covering topics such as network design and
-									administration, Python programming, and consultancy. Extra-curricular activities
-									included attendance at The Things Conference in Amsterdam and travel to Wuhan, China
-									(both in 2018).</p>
-							</div>
-						</div>
-					</div>
-
-					<div id="page-2" class="page two">
-						<h2 class="heading">Experience</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">September 2020 - Present</span>
-								<h2>Site Reliability Engineer</h2>
-								<span class="position">Cisco Systems</span>
-								<p>Working as part of Cisco IT's Network Engineering and Operations team. I specifically
-									focus on
-									process automation, while also focussing on Wired/Wireless access, and
-									hardware-based home VPN solutions.
-									I have experience in:
-								<ul>
-									<li>Cisco Catalyst Center</li>
-									<li>Cisco Meraki</li>
-									<li>Python & Netmiko</li>
-									<li>ServiceNow</li>
-									<li>Git workflows</li>
-									<li>CI/CD</li>
-								</ul>
-								</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">October 2019 - July 2020</span>
-								<h2>Student Demonstrator</h2>
-								<span class="position">Birmingham City University</span>
-								<p>Provided classroom lab support to students in the first and second years of their
-									undergraduate course in the area of Cisco Networking.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">July 2018 - September 2019</span>
-								<h2>Network Engineer Intern</h2>
-								<span class="position">Cisco Systems</span>
-								<p>Placement year as part of my degree, supporting Customer Experience testing labs. I
-									developed my programming and network management skills, creating various automation
-									tools for use within project testbeds or lab infrastructure.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">October 2017 - May 2018</span>
-								<h2>Student Demonstrator</h2>
-								<span class="position">Birmingham City University</span>
-								<p>Provided classroom lab support to students in the first year of their undergraduate
-									course.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">June 2015 - September 2016</span>
-								<h2>IT Support Engineer</h2>
-								<span class="position">Zodiac Seats UK (now Safran Seats GB)</span>
-								<p>Provided local/remote IT support and managed desktop deployment projects. Also
-									managed deployment of a revamped digital signage solution around the facility.</p>
-							</div>
-						</div>
-					</div>
-
-					<div id="page-4" class="page four">
-						<h2 class="heading">Awards &amp; Certifications</h2>
-						<p><i>For Cisco certifications, please see the related Credly badge for up-to-date expiry
-								information.</i></p>
-
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">11 Feb 2026</span>
-								<h2>Cisco Certified Network Professional Automation</h2>
-								<span class="position">Cisco Systems</span>
-								<p><a href="/files/CCNPAutomation.pdf">CCNP Certificate</a> | <a
-										href="https://www.credly.com/badges/02ec382a-1368-4237-891b-c9650130e0b4/public_url">Credly
-										Badge</a></p>
-								<p><a href="/files/AUTOCOR.pdf">AUTOCOR Certificate</a> | <a
-										href="https://www.credly.com/badges/c330126a-f9f5-4a43-b6d8-310bfbb8bcda/public_url">Credly
-										Badge</a></p>
-								<p><a href="/files/ENAUTO.pdf">ENAUTO Certificate</a> | <a
-										href="https://www.credly.com/badges/f4b265e6-4f42-4c33-9eca-ba5b6d6288fe/public_url">Credly
-										Badge</a></p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">18 Apr 2025 - 18 Apr 2028</span>
-								<h2>ITIL&reg; 4 Specialist: Monitor, Support and Fulfil</h2>
-								<span class="position">PeopleCert</span>
-								<p><a href="/files/itil4-msf.pdf">Certificate</a></p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">16 Apr 2024/span>
-									<h2>Cisco Certified Network Professional Enterprise</h2>
-									<span class="position">Cisco Systems</span>
-									<p>Specialism: Enterprise Automation and Programmability</p>
-									<p><a href="/files/CCNPEnterprise.pdf">CCNP Certificate</a> | <a
-											href="https://www.credly.com/badges/f942f82d-4586-49bc-8825-a363b8180a8b/public_url">Credly
-											Badge</a></p>
-									<p><a href="/files/ENCOR.pdf">ENCOR Certificate</a> | <a
-											href="https://www.credly.com/badges/fa200fc6-714f-43df-8341-7ffab9874a62/public_url">Credly
-											Badge</a></p>
-									<p><a href="/files/ENAUTO.pdf">ENAUTO Certificate</a> | <a
-											href="https://www.credly.com/badges/f4b265e6-4f42-4c33-9eca-ba5b6d6288fe/public_url">Credly
-											Badge</a></p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">31 May 2021 - 11 Apr 2028</span>
-								<h2>ITIL&reg; 4 Foundation</h2>
-								<span class="position">AXELOS</span>
-								<p><a href="/files/itil4-foundation.pdf">Certificate</a></p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">June 2020</span>
-								<h2>Microsoft Azure Fundamentals</h2>
-								<span class="position">Microsoft Corporation</span>
-								<p><a href="/files/azure-fundamentals.pdf">Certificate</a> | <a
-										href="https://www.credly.com/badges/bc21d220-1268-4a80-98bb-cbabc4c0dd6f/public_url">Credly
-										Badge</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-3">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Contact</h1>
-					<h2 class="mb-4">Contact Me</h2>
-					<p>Want to have a chat? Just drop me a line!</p>
-				</div>
-			</div>
-
-			<div class="row d-flex justify-content-center contact-info mb-5">
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="oi oi-envelope-closed"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Email</h3>
-							<p><a rel="me" href="mailto:luke@tainton.uk">luke@tainton.uk</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-	<footer class="ftco-footer ftco-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-					<p>© Luke Tainton,
-						<script>document.write(new Date().getFullYear());</script>. All rights reserved. This website
-						is made with <i class="icon-heart color-danger" aria-hidden="true"></i>, using a template made
-						by <a href="https://colorlib.com" target="_blank">Colorlib</a>.
-					</p>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<p>Proudly hosted by <a href="https://github.com/luketainton/luketainton.github.io">GitHub
-							Pages</a>.</p>
-				</div>
-			</div>
-		</div>
-	</footer>
-
-	<!-- loader -->
-	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
-		</svg></div>
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-migrate-3.0.1.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.stellar.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/aos.js"></script>
-	<script src="js/jquery.animateNumber.min.js"></script>
-	<script src="js/scrollax.min.js"></script>
-	<script src="js/main.js"></script>
-
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Luke Tainton, back to top"><span class="brand-mark">LT<span>.</span></span><span>Luke Tainton</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.2A8.5 8.5 0 0 1 9.8 4 8.5 8.5 0 1 0 20 14.2Z"/></svg><span>Theme</span></button>
+  </div></header>
+  <main id="main">
+    <section class="hero" id="top"><div class="container hero-grid">
+      <div><p class="hero-role">Luke Tainton / Network automation engineer</p>
+      <h1>Network automation, built for reliable operations.</h1>
+      <p class="hero-intro">I’m Luke Tainton, a Network Automation Engineer and Site Reliability Engineer working in IT network engineering. I use automation to make network operations more reliable, repeatable, and easier to manage.</p>
+      <div class="actions"><a class="button button-primary" href="#expertise">Areas of focus</a><a class="button button-secondary" href="#contact">Get in touch</a></div>
+      <div class="hero-meta"><span>CCNP Automation</span><span>CCNP Enterprise</span><span>Python &amp; Netmiko</span></div></div>
+    </div></section>
+    <section class="section" id="about"><div class="container about-grid"><h2>Engineering with an operations mindset.</h2><div class="about-copy"><p>I work at the intersection of network engineering and software. My current role is Site Reliability Engineer within Cisco IT’s Network Engineering and Operations team, where I focus on network automation and wired and wireless access.</p><p>I work with modern Cisco network controllers, including Cisco Catalyst Center and Cisco Meraki. I’m proficient in AI-assisted network operations and software development, and I’m now exploring fully autonomous agentic network operations through Cisco Cloud Control’s customer-zero initiative.</p><a class="text-link" href="https://github.com/luketainton" rel="me">GitHub profile</a></div></div></section>
+    <section class="section expertise-section" id="expertise"><div class="container"><div class="section-heading"><h2>Areas of focus</h2></div><div class="expertise-grid">
+      <article class="expertise-card featured"><h3>Network automation</h3><p>Building repeatable network workflows and tools that reduce manual effort and support consistent operations.</p><ul class="tags"><li>Python</li><li>Netmiko</li><li>CI/CD</li><li>Git workflows</li></ul></article>
+      <article class="expertise-card"><h3>Network engineering</h3><p>Working across enterprise wired and wireless access using modern network controllers and operational tooling.</p><ul class="tags"><li>Cisco Catalyst Center</li><li>Cisco Meraki</li></ul></article>
+      <article class="expertise-card"><h3>Site reliability</h3><p>Applying an operations mindset to improve the reliability and maintainability of network services and processes.</p><ul class="tags"><li>Operations</li><li>ServiceNow</li></ul></article>
+    </div></div></section>
+    <section class="section writing-section" id="writing"><div class="container"><div class="writing-feature"><div><h2>Published writing</h2></div><article><p class="writing-meta">Cisco Blogs / October 2025 / Co-authored with colleague</p><h3><a href="https://blogs.cisco.com/cisco-on-cisco/streamlined-it-network-operations-catalyst-center">How Cisco IT streamlined network operations with Cisco Catalyst Center and Splunk</a></h3><p>A look at how automation, AI-driven insights, and network data support more proactive operations.</p><a class="text-link" href="https://blogs.cisco.com/cisco-on-cisco/streamlined-it-network-operations-catalyst-center">Read the article</a></article></div></div></section>
+    <section class="section" id="experience"><div class="container"><div class="section-heading"><h2>Experience</h2></div><div class="timeline">
+      <article class="timeline-item"><div class="timeline-date">2020 — Present</div><div><h3>Site Reliability Engineer</h3><p class="organization">Cisco Systems · IT Network Engineering and Operations</p><p>I focus on network automation and wired and wireless access using Cisco Catalyst Center and Cisco Meraki. I use AI-assisted approaches in network operations and software development, and I’m a leading internal customer and partner for Cisco Cloud Control as I explore fully autonomous agentic network operations.</p></div></article>
+      <article class="timeline-item"><div class="timeline-date">2018 — 2019</div><div><h3>Network Engineer Intern</h3><p class="organization">Cisco Systems · Customer Experience</p><p>Supported network testing labs during my placement year and built automation tools for project testbeds and lab infrastructure.</p></div></article>
+      <article class="timeline-item"><div class="timeline-date">2016 — 2020</div><div><h3>Computer Networks BSc (Hons)</h3><p class="organization">Birmingham City University</p><p>Graduated with First Class Honours and supported students in Cisco networking labs as a Student Demonstrator. In 2018, I joined a two-week cultural exchange in Wuhan, attending lectures at Wuhan University of Science and Technology and visiting technology companies with university staff and students.</p><a class="text-link" href="https://www.bcu.ac.uk/student-info/i-am-bcu/luke-tainton">Read my BCU student profile</a></div></article>
+      <article class="timeline-item"><div class="timeline-date">2015 — 2016</div><div><h3>IT Support Engineer</h3><p class="organization">Zodiac Seats UK (now Safran Seats GB)</p><p>Provided onsite and remote IT support, managed desktop deployment projects, and rolled out a refreshed digital signage system across the facility.</p></div></article>
+    </div></div></section>
+    <section class="section credentials-section" id="credentials"><div class="container"><div class="section-heading"><h2>Credentials</h2></div><div class="credential-grid">
+      <article class="credential-card"><div class="credential-top">Cisco / 2026</div><h3>CCNP Automation</h3><p>Automation and programmability across network environments.</p><div class="credential-links"><a href="https://www.credly.com/badges/02ec382a-1368-4237-891b-c9650130e0b4/public_url">View Credly badge</a></div></article>
+      <article class="credential-card"><div class="credential-top">Cisco / 2024</div><h3>CCNP Enterprise</h3><p>Enterprise networking, with an automation and programmability specialism.</p><div class="credential-links"><a href="https://www.credly.com/badges/f942f82d-4586-49bc-8825-a363b8180a8b/public_url">View Credly badge</a></div></article>
+    </div><details class="more-credentials"><summary>More credentials <span aria-hidden="true">+</span></summary><div class="more-grid"><a href="https://www.credly.com/badges/3071dbe0-e643-4003-ba08-738bc101fdeb/public_url">Cisco CCNA Automation</a><a href="https://www.credly.com/badges/f90cbaf0-60ce-4e1c-90ab-5f7c9765cd20/public_url">Cisco CCNA</a><a href="files/itil4-msf.pdf">ITIL 4 Specialist: Monitor, Support and Fulfil</a><a href="files/itil4-foundation.pdf">ITIL 4 Foundation</a><a href="https://www.credly.com/badges/bc21d220-1268-4a80-98bb-cbabc4c0dd6f/public_url">Microsoft Azure Fundamentals</a></div></details></div></section>
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><h2>Let’s connect.</h2><p>Interested in network automation, reliability, or sharing ideas? Drop me a line.</p></div><div class="contact-actions"><a class="button button-light" href="mailto:luke@tainton.uk">luke@tainton.uk</a><a class="button button-outline-light" href="https://linkedin.com/in/luketainton" rel="me">LinkedIn</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Luke Tainton</span></div></footer>
 </body>
-
 </html>

@@ -1,13 +1,21 @@
 {
-  "extends": ["config:recommended"],
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
+  "dependencyDashboard": true,
+  "dependencyDashboardAutoclose": true,
+  "labels": ["type/dependencies"],
+  "platformCommit": "enabled",
+  "rebaseWhen": "behind-base-branch",
+  "rollbackPrs": true,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": ["security"],
+    "prCreation": "immediate"
+  },
   "semanticCommits": "enabled",
   "semanticCommitScope": "deps",
-  "semanticCommitType": "feat",
+  "semanticCommitType": "chore",
   "packageRules": [
-    {
-      "matchDepTypes": ["devDependencies"],
-      "automerge": true
-    },
     {
       "matchUpdateTypes": ["patch"],
       "automerge": true
