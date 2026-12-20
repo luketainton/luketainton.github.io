@@ -1,7 +1,9 @@
 {
   "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
-  "dependencyDashboard": true,
-  "dependencyDashboardAutoclose": true,
+  "dependencyDashboard": {
+    "enabled": true,
+    "autoclose": true
+  },
   "labels": ["type/dependencies"],
   "platformCommit": "enabled",
   "rebaseWhen": "behind-base-branch",
